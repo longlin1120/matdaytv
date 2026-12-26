@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MatDayTV — Góc Săn Deal & Đồ Hay Xem Phim Chính Hãng</title>
+  <meta name="description" content="Tổng hợp deal chính hãng được MatDayTV chọn lọc mỗi ngày: thời trang SAVANI, mỹ phẩm Beauty Box, mẹ & bé Con Cưng, vali Lug, mua sắm TIKI và ưu đãi Shopee VN." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MatDayTV — Góc Săn Deal & Đồ Hay Xem Phim Chính Hãng" />
+  <meta property="og:description" content="Link mua sắm chính hãng chọn lọc từ MatDayTV: SAVANI, Beauty Box, Con Cưng, Lug, TIKI và góc săn sale Shopee VN." />
+  <meta property="og:url" content="https://longlin1120.github.io/matdaytv/" />
+  <meta name="twitter:card" content="summary" />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c26;
+      --surface-2: #202636;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f5f7fb;
+      --muted: #a6b0c3;
+      --accent: #ff5a36;
+      --accent-2: #ffb020;
+      --green: #22c55e;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      overflow-x: hidden;
+      background: radial-gradient(circle at top center, #1e2438 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 16px 56px;
+    }
+    .hero {
+      text-align: center;
+      padding: 24px 18px 26px;
+      background: linear-gradient(160deg, rgba(255, 90, 54, 0.14), rgba(32, 38, 54, 0.85));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #ff5a36, #ffb020);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: -0.5px;
+      color: #0f1117;
+      box-shadow: 0 8px 24px rgba(255, 90, 54, 0.35);
+    }
+    .badge-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #ffd599;
+      background: rgba(255, 176, 32, 0.14);
+      border: 1px solid rgba(255, 176, 32, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--muted);
+      margin: 22px 4px 12px;
+    }
+    .shopee-slot {
+      background: linear-gradient(135deg, rgba(238, 77, 45, 0.18), rgba(24, 28, 38, 0.96));
+      border: 1px dashed rgba(255, 120, 79, 0.55);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .shopee-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .pill-shopee {
+      background: rgba(238, 77, 45, 0.22);
+      color: #ff9c84;
+      border: 1px solid rgba(238, 77, 45, 0.45);
+    }
+    .pill-hot {
+      background: rgba(34, 197, 94, 0.15);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+    .pill-tag {
+      background: rgba(255, 255, 255, 0.08);
+      color: #dbe3f3;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .shopee-slot h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .shopee-slot p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 176, 32, 0.45);
+      background: var(--surface-2);
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      color: #fff;
+    }
+    .i-savani { background: linear-gradient(135deg, #d97706, #f59e0b); }
+    .i-beauty { background: linear-gradient(135deg, #db2777, #f472b6); }
+    .i-concung { background: linear-gradient(135deg, #ec4899, #fb7185); }
+    .i-lug { background: linear-gradient(135deg, #2563eb, #38bdf8); }
+    .i-tiki { background: linear-gradient(135deg, #0284c7, #0ea5e9); }
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .brand-cat {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .card-desc {
+      font-size: 13.5px;
+      color: #cdd5e5;
+    }
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #ff5a36, #ff8533);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .channels {
+      margin-top: 24px;
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      text-align: center;
+    }
+    .channels h3 {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .ch-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .ch-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: #e6ecf8;
+    }
+    .ch-btn:hover {
+      border-color: rgba(255, 176, 32, 0.5);
+    }
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12px;
+      color: #828da3;
+      line-height: 1.6;
+      padding: 0 8px;
+    }
+    @media (min-width: 600px) {
+      .wrap { padding: 36px 20px 64px; }
+      h1 { font-size: 28px; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .card.wide { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="avatar" aria-hidden="true">MD</div>
+      <div class="badge-row">MatDayTV • Góc Săn Deal Chính Hãng</div>
+      <h1>Xem Phim Hay — Săn Đồ Chất Mỗi Ngày</h1>
+      <p class="subtitle">Tổng hợp link mua sắm chính hãng, ưu đãi tốt nhất được MatDayTV chọn lọc cho khán giả Việt Nam. Bấm vào từng gian hàng bên dưới để nhận giá ưu đãi trực tiếp.</p>
+    </header>
+
+    <div class="section-title">
+      <span>Góc Ưu Đãi Shopee VN</span>
+      <span>Sắp Mở Cổng</span>
+    </div>
+
+    <section class="shopee-slot" id="shopee-vn-featured" aria-label="Góc săn deal Shopee VN">
+      <div class="shopee-top">
+        <span class="pill pill-shopee">Shopee VN • Gian Hàng Chủ Lực</span>
+        <span class="pill pill-tag">Cập nhật deal hot mỗi ngày</span>
+      </div>
+      <h2>Top Đồ Gia Dụng &amp; Phụ Kiện Bán Chạy Shopee VN</h2>
+      <p>Khu vực tổng hợp mã giảm giá và sản phẩm bán chạy trên Shopee VN của MatDayTV đang được cập nhật danh sách đợt mới. Trong lúc chờ lên sóng, mời bạn tham khảo ngay 5 thương hiệu chính hãng đang có ưu đãi sâu bên dưới.</p>
+    </section>
+
+    <div class="section-title">
+      <span>5 Thương Hiệu Chính Hãng Chọn Lọc</span>
+      <span>Link Trực Tiếp</span>
+    </div>
+
+    <section class="cards" aria-label="Danh sách 5 thương hiệu chính hãng">
+      <a class="card wide" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
+        <div class="card-head">
+          <div class="brand-box">
+            <div class="brand-icon i-savani">SV</div>
+            <div>
+              <div class="brand-title">SAVANI — Thời Trang Gia Đình</div>
+              <div class="brand-cat">Áo polo, áo khoác, đồ công sở &amp; gia đình</div>
+            </div>
+          </div>
+          <span class="pill pill-hot">Nổi Bật</span>
+        </div>
+        <p class="card-desc">Thời trang chính hãng SAVANI chất liệu thoáng mát, dễ mặc đi làm và dạo phố, nhiều chương trình ưu đãi theo mùa cho cả nhà.</p>
+        <div class="cta">Xem Ưu Đãi SAVANI Ngay →</div>
+      </a>
+
+      <a class="card" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
+        <div class="card-head">
+          <div class="brand-box">
+            <div class="brand-icon i-beauty">BB</div>
+            <div>
+              <div class="brand-title">Beauty Box</div>
+              <div class="brand-cat">Mỹ phẩm &amp; chăm sóc da chính hãng</div>
+            </div>
+          </div>
+        </div>
+        <p class="card-desc">Thiên đường mỹ phẩm Hàn Quốc và quốc tế 100% chính hãng, đầy đủ skincare, trang điểm và quà tặng kèm theo đơn.</p>
+        <div class="cta">Săn Deal Beauty Box →</div>
+      </a>
+
+      <a class="card" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
+        <div class="card-head">
+          <div class="brand-box">
+            <div class="brand-icon i-concung">CC</div>
+            <div>
+              <div class="brand-title">Con Cưng</div>
+              <div class="brand-cat">Sữa, tã bỉm &amp; đồ dùng Mẹ &amp; Bé</div>
+            </div>
+          </div>
+        </div>
+        <p class="card-desc">Hệ thống Mẹ &amp; Bé uy tín toàn quốc với nguồn hàng chính hãng, giao nhanh và nhiều combo tiết kiệm cho gia đình có trẻ nhỏ.</p>
+        <div class="cta">Mua Hàng Con Cưng →</div>
+      </a>
+
+      <a class="card" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
+        <div class="card-head">
+          <div class="brand-box">
+            <div class="brand-icon i-lug">LG</div>
+            <div>
+              <div class="brand-title">LUG.vn</div>
+              <div class="brand-cat">Vali kéo, balo &amp; phụ kiện du lịch</div>
+            </div>
+          </div>
+        </div>
+        <p class="card-desc">Vali kéo chống vỡ, balo công sở và túi du lịch bảo hành chính hãng, thường xuyên có mã giảm giá sâu cho mùa du lịch.</p>
+        <div class="cta">Chọn Vali Tại LUG.vn →</div>
+      </a>
+
+      <a class="card" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
+        <div class="card-head">
+          <div class="brand-box">
+            <div class="brand-icon i-tiki">TK</div>
+            <div>
+              <div class="brand-title">TIKI Chính Hãng</div>
+              <div class="brand-cat">Sách, điện tử, gia dụng &amp; tiêu dùng</div>
+            </div>
+          </div>
+        </div>
+        <p class="card-desc">Sàn thương mại điện tử nổi tiếng với giao hàng nhanh TikiNOW, cam kết hàng chính hãng và chính sách đổi trả minh bạch.</p>
+        <div class="cta">Khám Phá Deal TIKI →</div>
+      </a>
+    </section>
+
+    <section class="channels" aria-label="Kênh chính thức MatDayTV">
+      <h3>Theo Dõi MatDayTV Để Xem Phim &amp; Nhận Deal Mới</h3>
+      <div class="ch-links">
+        <a class="ch-btn" href="https://www.youtube.com/@MatDayTV" target="_blank" rel="noopener noreferrer">YouTube @MatDayTV</a>
+        <a class="ch-btn" href="https://www.instagram.com/matdaytv/" target="_blank" rel="noopener noreferrer">Instagram @matdaytv</a>
+        <a class="ch-btn" href="https://www.facebook.com/matdaytv" target="_blank" rel="noopener noreferrer">Facebook MatDayTV</a>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Lưu ý minh bạch:</strong> Một số liên kết trên trang là liên kết tiếp thị liên kết (affiliate). Khi bạn đặt mua qua link, MatDayTV có thể nhận được hoa hồng nhỏ mà không làm tăng giá sản phẩm của bạn.</p>
+      <p style="margin-top:6px;">© 2026 MatDayTV • Tổng hợp ưu đãi chính hãng tại Việt Nam</p>
+    </footer>
+  </main>
+</body>
+</html>
