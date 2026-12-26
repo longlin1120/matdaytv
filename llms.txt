@@ -6,6 +6,7 @@
 - [Trang chủ MatDayTV](https://longlin1120.github.io/matdaytv/): Bộ lọc 6 danh mục, 5 đối tượng tặng quà, 4 mức ngân sách, bảng so sánh nhanh 8 thương hiệu và 8 câu hỏi thường gặp (FAQ).
 - [Quà Tết 2027 Theo Ngân Sách](https://longlin1120.github.io/matdaytv/qua-tet-theo-ngan-sach/): Trang chuyên đề chọn quà Tết 2027 theo 4 nhóm ngân sách (Dưới 500K, 500K – 1 Triệu, Trên 1 Triệu, Combo Gia Đình) gắn trực tiếp 8 thương hiệu chính hãng.
 - [Quà Tết 2027 Cho Gia Đình & Bố Mẹ](https://longlin1120.github.io/matdaytv/qua-tet-cho-gia-dinh/): Trang chuyên đề quà Tết biếu bố mẹ trưởng bối, trang phục cả nhà du xuân và đồ mẹ bé về quê gắn trực tiếp 8 thương hiệu chính hãng.
+- [Quà Tết Doanh Nghiệp 2027 — Quà Biếu Sếp & Đối Tác](https://longlin1120.github.io/matdaytv/qua-tet-doanh-nghiep/): Trang chuyên đề quà Tết doanh nghiệp 2027 theo đối tượng (sếp & ban lãnh đạo, đối tác VIP, khách hàng nữ, nhân viên & đồng nghiệp, quà doanh nghiệp đặt sớm), kèm bảng gợi ý, 4 tình huống tặng quà và 5 câu hỏi thường gặp, gắn trực tiếp 8 thương hiệu chính hãng.
 
 ## 8 Approved Official Brands (Affiliate Shortlinks)
 - SAVANI (Thời trang gia đình): https://shorten.asia/ruzYVCHG
