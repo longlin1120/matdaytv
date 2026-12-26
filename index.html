@@ -644,8 +644,18 @@
       </div>
     </div>
 
+    <div class="gift-filter-wrap" id="budget-filter-wrap">
+      <div class="gift-filter-label">💰 Lọc nhanh theo ngân sách Tết 2027</div>
+      <div class="filter-bar" role="tablist" aria-label="Bộ lọc quà Tết theo ngân sách">
+        <button type="button" class="filter-pill budget-pill active" data-budget-filter="all" aria-pressed="true">Tất cả mức giá</button>
+        <button type="button" class="filter-pill budget-pill" data-budget-filter="under-300k" aria-pressed="false">Dưới 300K</button>
+        <button type="button" class="filter-pill budget-pill" data-budget-filter="300k-700k" aria-pressed="false">300K – 700K</button>
+        <button type="button" class="filter-pill budget-pill" data-budget-filter="over-700k" aria-pressed="false">Trên 700K</button>
+      </div>
+    </div>
+
     <section class="cards" id="brand-cards" aria-label="Danh sách 8 thương hiệu chính hãng">
-      <a class="card" data-cat="thoi-trang" data-gift="tu-thuong" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tu-thuong" data-budget="under-300k 300k-700k" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/savani.png" alt="Ưu đãi thời trang chính hãng SAVANI từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -664,7 +674,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="my-pham" data-gift="tang-me" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="my-pham" data-gift="tang-me" data-budget="under-300k 300k-700k" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/beautybox.png" alt="Ưu đãi mỹ phẩm chính hãng Beauty Box từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -683,7 +693,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="me-be" data-gift="gia-dinh" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="me-be" data-gift="gia-dinh" data-budget="under-300k 300k-700k" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/concung.png" alt="Ưu đãi mẹ và bé chính hãng Con Cưng từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -701,7 +711,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="du-lich" data-gift="tang-bo" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="du-lich" data-gift="tang-bo" data-budget="over-700k" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/lug.png" alt="Ưu đãi vali và phụ kiện du lịch LUG.vn từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -720,7 +730,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="mua-nhanh" data-gift="gia-dinh" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="mua-nhanh" data-gift="gia-dinh" data-budget="under-300k 300k-700k over-700k" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/tiki.png" alt="Ưu đãi mua sắm chính hãng TIKI từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -739,7 +749,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="thoi-trang" data-gift="tang-bo" href="https://shorten.asia/v2HcaWtR" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tang-bo" data-budget="300k-700k over-700k" href="https://shorten.asia/v2HcaWtR" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-aristino">AR</div>
@@ -757,7 +767,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="thoi-trang" data-gift="tang-me" href="https://shorten.asia/9PTrbQ2e" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tang-me" data-budget="300k-700k over-700k" href="https://shorten.asia/9PTrbQ2e" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-vera">VR</div>
@@ -775,7 +785,7 @@
         </div>
       </a>
 
-      <a class="card" data-cat="thoi-trang" data-gift="tu-thuong" href="https://shorten.asia/NkuZEjCg" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tu-thuong" data-budget="under-300k 300k-700k" href="https://shorten.asia/NkuZEjCg" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-shondo">SD</div>
@@ -850,6 +860,7 @@
     (function () {
       var catPills = document.querySelectorAll('.filter-pill[data-filter]');
       var giftPills = document.querySelectorAll('.filter-pill[data-gift]');
+      var budgetPills = document.querySelectorAll('.filter-pill[data-budget-filter]');
       var cards = document.querySelectorAll('#brand-cards .card');
 
       function setActive(list, activeBtn) {
@@ -865,6 +876,7 @@
           var key = btn.getAttribute('data-filter');
           setActive(catPills, btn);
           setActive(giftPills, giftPills[0]);
+          setActive(budgetPills, budgetPills[0]);
           cards.forEach(function (card) {
             var match = key === 'all' || card.getAttribute('data-cat') === key;
             card.classList.toggle('is-hidden', !match);
@@ -877,8 +889,23 @@
           var key = btn.getAttribute('data-gift');
           setActive(giftPills, btn);
           setActive(catPills, catPills[0]);
+          setActive(budgetPills, budgetPills[0]);
           cards.forEach(function (card) {
             var match = key === 'all' || card.getAttribute('data-gift') === key;
+            card.classList.toggle('is-hidden', !match);
+          });
+        });
+      });
+
+      budgetPills.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-budget-filter');
+          setActive(budgetPills, btn);
+          setActive(catPills, catPills[0]);
+          setActive(giftPills, giftPills[0]);
+          cards.forEach(function (card) {
+            var budgets = (card.getAttribute('data-budget') || '').split(/\s+/);
+            var match = key === 'all' || budgets.indexOf(key) !== -1;
             card.classList.toggle('is-hidden', !match);
           });
         });
