@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6b35'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='white'%3EMD%3C/text%3E%3C/svg%3E" />
   <title>MatDayTV — Góc Săn Deal & Đồ Hay Xem Phim Chính Hãng</title>
   <meta name="description" content="Tổng hợp deal chính hãng được MatDayTV chọn lọc mỗi ngày: thời trang SAVANI, mỹ phẩm Beauty Box, mẹ & bé Con Cưng, vali Lug, mua sắm TIKI và ưu đãi Shopee VN." />
   <meta property="og:type" content="website" />
@@ -318,6 +319,65 @@
     .card.is-hidden {
       display: none;
     }
+    .hero-share {
+      margin-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 176, 32, 0.45);
+      background: rgba(255, 176, 32, 0.12);
+      color: #ffd166;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .hero-share:hover {
+      background: rgba(255, 176, 32, 0.22);
+      border-color: rgba(255, 176, 32, 0.75);
+    }
+    .filter-wrap.gift-wrap {
+      margin-top: 10px;
+    }
+    .filter-pill.gift-pill.active {
+      background: linear-gradient(135deg, #d97706, #f59e0b);
+    }
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+      margin-top: auto;
+    }
+    .card-actions .cta {
+      flex: 1 1 auto;
+    }
+    .share-btn {
+      flex: 0 0 auto;
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: #dbe3f2;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 0 11px;
+      border-radius: 12px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+    .share-btn:hover {
+      border-color: rgba(255, 176, 32, 0.55);
+      color: #fff;
+    }
+    .share-btn.copied, .hero-share.copied {
+      background: rgba(16, 185, 129, 0.2);
+      border-color: rgba(16, 185, 129, 0.6);
+      color: #6ee7b7;
+    }
     @media (min-width: 600px) {
       .wrap { padding: 36px 20px 64px; }
       h1 { font-size: 28px; }
@@ -402,6 +462,7 @@
       <div class="badge-row">MatDayTV • Góc Săn Deal Chính Hãng</div>
       <h1>Xem Phim Hay — Săn Đồ Chất Mỗi Ngày</h1>
       <p class="subtitle">Tổng hợp link mua sắm chính hãng, ưu đãi tốt nhất được MatDayTV chọn lọc cho khán giả Việt Nam. Bấm vào từng gian hàng bên dưới để nhận giá ưu đãi trực tiếp.</p>
+      <button type="button" class="hero-share" data-copy-url="https://longlin1120.github.io/matdaytv/" aria-label="Sao chép link chia sẻ trang MatDayTV">🔗 Sao chép link chia sẻ (Zalo / Facebook)</button>
     </header>
 
     <div class="section-title">
@@ -435,8 +496,19 @@
       </div>
     </div>
 
+    <div class="filter-wrap gift-wrap" aria-label="Quà Tết 2027 theo người nhận">
+      <div class="filter-label">🎁 Quà Tết 2027 theo người nhận</div>
+      <div class="filter-bar" role="tablist" aria-label="Bộ lọc quà Tết theo người nhận">
+        <button type="button" class="filter-pill gift-pill active" data-gift="all" aria-pressed="true">Tất cả người nhận</button>
+        <button type="button" class="filter-pill gift-pill" data-gift="tang-bo" aria-pressed="false">Tặng Bố</button>
+        <button type="button" class="filter-pill gift-pill" data-gift="tang-me" aria-pressed="false">Tặng Mẹ &amp; Người thương</button>
+        <button type="button" class="filter-pill gift-pill" data-gift="tu-thuong" aria-pressed="false">Tự thưởng</button>
+        <button type="button" class="filter-pill gift-pill" data-gift="gia-dinh" aria-pressed="false">Cho Bé &amp; Gia đình</button>
+      </div>
+    </div>
+
     <section class="cards" id="brand-cards" aria-label="Danh sách 8 thương hiệu chính hãng">
-      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tu-thuong" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/savani.png" alt="Ưu đãi thời trang chính hãng SAVANI từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -449,10 +521,13 @@
           <span class="pill pill-hot">Nổi Bật</span>
         </div>
         <p class="card-desc">Thời trang chính hãng SAVANI chất liệu thoáng mát, dễ mặc đi làm và dạo phố, nhiều chương trình ưu đãi theo mùa cho cả nhà.</p>
-        <div class="cta">Xem Ưu Đãi SAVANI Ngay →</div>
+        <div class="card-actions">
+          <div class="cta">Xem Ưu Đãi SAVANI Ngay →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="my-pham" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="my-pham" data-gift="tang-me" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/beautybox.png" alt="Ưu đãi mỹ phẩm chính hãng Beauty Box từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -464,10 +539,13 @@
           </div>
         </div>
         <p class="card-desc">Thiên đường mỹ phẩm Hàn Quốc và quốc tế 100% chính hãng, đầy đủ skincare, trang điểm và quà tặng kèm theo đơn.</p>
-        <div class="cta">Săn Deal Beauty Box →</div>
+        <div class="card-actions">
+          <div class="cta">Săn Deal Beauty Box →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="me-be" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="me-be" data-gift="gia-dinh" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/concung.png" alt="Ưu đãi mẹ và bé chính hãng Con Cưng từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -479,10 +557,13 @@
           </div>
         </div>
         <p class="card-desc">Hệ thống Mẹ &amp; Bé uy tín toàn quốc với nguồn hàng chính hãng, giao nhanh và nhiều combo tiết kiệm cho gia đình có trẻ nhỏ.</p>
-        <div class="cta">Mua Hàng Con Cưng →</div>
+        <div class="card-actions">
+          <div class="cta">Mua Hàng Con Cưng →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="du-lich" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="du-lich" data-gift="tang-bo" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/lug.png" alt="Ưu đãi vali và phụ kiện du lịch LUG.vn từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -494,10 +575,13 @@
           </div>
         </div>
         <p class="card-desc">Vali kéo chống vỡ, balo công sở và túi du lịch bảo hành chính hãng, thường xuyên có mã giảm giá sâu cho mùa du lịch.</p>
-        <div class="cta">Chọn Vali Tại LUG.vn →</div>
+        <div class="card-actions">
+          <div class="cta">Chọn Vali Tại LUG.vn →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="mua-nhanh" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="mua-nhanh" data-gift="gia-dinh" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/tiki.png" alt="Ưu đãi mua sắm chính hãng TIKI từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -509,10 +593,13 @@
           </div>
         </div>
         <p class="card-desc">Sàn thương mại điện tử nổi tiếng với giao hàng nhanh TikiNOW, cam kết hàng chính hãng và chính sách đổi trả minh bạch.</p>
-        <div class="cta">Khám Phá Deal TIKI →</div>
+        <div class="card-actions">
+          <div class="cta">Khám Phá Deal TIKI →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/v2HcaWtR" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tang-bo" href="https://shorten.asia/v2HcaWtR" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-aristino">AR</div>
@@ -524,10 +611,13 @@
           <span class="pill pill-hot">Mới</span>
         </div>
         <p class="card-desc">Thương hiệu thời trang nam cao cấp hàng đầu Việt Nam với phom dáng chuẩn, chất liệu thoáng nhẹ và nhiều ưu đãi chính hãng.</p>
-        <div class="cta">Xem Ưu Đãi Aristino →</div>
+        <div class="card-actions">
+          <div class="cta">Xem Ưu Đãi Aristino →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/9PTrbQ2e" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tang-me" href="https://shorten.asia/9PTrbQ2e" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-vera">VR</div>
@@ -539,10 +629,13 @@
           <span class="pill pill-hot">Mới</span>
         </div>
         <p class="card-desc">Thương hiệu nội y và đồ mặc nhà nữ uy tín với chất liệu mềm mại, thiết kế tinh tế và chính sách mua sắm trực tiếp chính hãng.</p>
-        <div class="cta">Khám Phá VERA Ngay →</div>
+        <div class="card-actions">
+          <div class="cta">Khám Phá VERA Ngay →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
 
-      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/NkuZEjCg" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" data-gift="tu-thuong" href="https://shorten.asia/NkuZEjCg" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-shondo">SD</div>
@@ -554,7 +647,10 @@
           <span class="pill pill-hot">Mới</span>
         </div>
         <p class="card-desc">Thương hiệu giày sandal Việt Nam êm chân, bền bỉ, phù hợp đi học, đi làm và dạo phố với nhiều mẫu mã cập nhật liên tục.</p>
-        <div class="cta">Chọn Giày Shondo →</div>
+        <div class="card-actions">
+          <div class="cta">Chọn Giày Shondo →</div>
+          <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
+        </div>
       </a>
     </section>
 
@@ -574,20 +670,79 @@
   </main>
   <script>
     (function () {
-      var pills = document.querySelectorAll('.filter-pill');
+      var catPills = document.querySelectorAll('.filter-pill[data-filter]');
+      var giftPills = document.querySelectorAll('.filter-pill[data-gift]');
       var cards = document.querySelectorAll('#brand-cards .card');
-      pills.forEach(function (btn) {
+
+      function setActive(list, activeBtn) {
+        list.forEach(function (p) {
+          var isAct = p === activeBtn;
+          p.classList.toggle('active', isAct);
+          p.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+        });
+      }
+
+      catPills.forEach(function (btn) {
         btn.addEventListener('click', function () {
           var key = btn.getAttribute('data-filter');
-          pills.forEach(function (p) {
-            var active = p === btn;
-            p.classList.toggle('active', active);
-            p.setAttribute('aria-pressed', active ? 'true' : 'false');
-          });
+          setActive(catPills, btn);
+          setActive(giftPills, giftPills[0]);
           cards.forEach(function (card) {
             var match = key === 'all' || card.getAttribute('data-cat') === key;
             card.classList.toggle('is-hidden', !match);
           });
+        });
+      });
+
+      giftPills.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-gift');
+          setActive(giftPills, btn);
+          setActive(catPills, catPills[0]);
+          cards.forEach(function (card) {
+            var match = key === 'all' || card.getAttribute('data-gift') === key;
+            card.classList.toggle('is-hidden', !match);
+          });
+        });
+      });
+
+      function copyText(text, btn) {
+        var orig = btn.getAttribute('data-orig') || btn.textContent;
+        btn.setAttribute('data-orig', orig);
+        function done() {
+          btn.classList.add('copied');
+          btn.textContent = '✓ Đã sao chép link';
+          setTimeout(function () {
+            btn.classList.remove('copied');
+            btn.textContent = orig;
+          }, 1800);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () {
+            fallbackCopy(text, done);
+          });
+        } else {
+          fallbackCopy(text, done);
+        }
+      }
+
+      function fallbackCopy(text, cb) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        cb();
+      }
+
+      document.querySelectorAll('[data-copy-url]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          copyText(btn.getAttribute('data-copy-url'), btn);
         });
       });
     })();
