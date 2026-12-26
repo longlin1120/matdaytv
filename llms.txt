@@ -1,21 +1,21 @@
-# MatDayTV — Cổng Ưu Đãi & Gợi Ý Quà Tết 2027 Chính Hãng Tại Việt Nam
+# MatDayTV — Cẩm Nang Mua Sắm & Quà Tết 2027 Việt Nam
 
-> Trang tổng hợp liên kết chính thức từ 8 thương hiệu chính hãng tại Việt Nam do MatDayTV chọn lọc, hỗ trợ lọc nhanh theo ngành hàng, người nhận quà Tết 2027 và ngân sách (Dưới 300K / 300K–700K / Trên 700K). Lưu ý minh bạch: trang có sử dụng liên kết tiếp thị (affiliate links), giá và ưu đãi do thương hiệu cập nhật trực tiếp.
+> Trang tổng hợp gợi ý mua sắm & quà Tết 2027 tại Việt Nam từ 8 thương hiệu chính hãng (liên kết tiếp thị ACCESSTRADE), hỗ trợ lọc theo danh mục, đối tượng tặng quà và ngân sách.
 
-## Trang Chính
-- [Trang chủ MatDayTV](https://longlin1120.github.io/matdaytv/): Bộ lọc nhanh theo ngành hàng, người nhận quà Tết 2027, mức ngân sách, nút sao chép link chia sẻ và 8 câu hỏi thường gặp (FAQ).
+## Pages
+- [Trang chủ MatDayTV](https://longlin1120.github.io/matdaytv/): Bộ lọc 6 danh mục, 5 đối tượng tặng quà, 4 mức ngân sách, bảng so sánh nhanh 8 thương hiệu và 8 câu hỏi thường gặp (FAQ).
+- [Quà Tết 2027 Theo Ngân Sách](https://longlin1120.github.io/matdaytv/qua-tet-theo-ngan-sach/): Trang chuyên đề chọn quà Tết 2027 theo 4 nhóm ngân sách (Dưới 500K, 500K – 1 Triệu, Trên 1 Triệu, Combo Gia Đình) gắn trực tiếp 8 thương hiệu chính hãng.
 
-## 8 Thương Hiệu Chính Hãng Chọn Lọc
-- [SAVANI](https://shorten.asia/ruzYVCHG): Thời trang gia đình, đồ mặc thường ngày (Dưới 300K – 700K).
-- [Beauty Box](https://shorten.asia/4vk7XtDf): Mỹ phẩm và chăm sóc da chính hãng (Dưới 300K – 700K).
-- [Con Cưng](https://shorten.asia/81qSC6wd): Đồ dùng mẹ và bé chính hãng (Dưới 300K – 700K).
-- [LUG.vn](https://shorten.asia/5cbwPbF8): Vali kéo và phụ kiện du lịch, về quê ăn Tết (Trên 700K).
-- [TIKI](https://shorten.asia/MtmchQtP): Mua sắm chính hãng đa ngành, gia dụng, ấm trà biếu Tết (Đa mức ngân sách).
-- [Aristino](https://shorten.asia/v2HcaWtR): Thời trang nam cao cấp, áo sơ mi biếu bố (300K – Trên 700K).
-- [VERA](https://shorten.asia/9PTrbQ2e): Đồ mặc nhà và thời trang nữ thanh lịch (300K – Trên 700K).
-- [Shondo](https://shorten.asia/NkuZEjCg): Giày dép năng động, dép quai hậu dạo đường hoa Tết (Dưới 300K – 700K).
+## 8 Approved Official Brands (Affiliate Shortlinks)
+- SAVANI (Thời trang gia đình): https://shorten.asia/ruzYVCHG
+- Beauty Box (Mỹ phẩm Hàn Quốc): https://shorten.asia/4vk7XtDf
+- Con Cưng (Mẹ & Bé): https://shorten.asia/81qSC6wd
+- LUG.vn (Vali & Balo du lịch): https://shorten.asia/5cbwPbF8
+- TIKI (Đa ngành hàng giao nhanh): https://shorten.asia/MtmchQtP
+- Aristino (Thời trang nam cao cấp): https://shorten.asia/v2HcaWtR
+- VERA (Nội y & đồ mặc nhà cao cấp): https://shorten.asia/9PTrbQ2e
+- Shondo (Sandal & giày thể thao): https://shorten.asia/NkuZEjCg
 
-## Kênh Chính Thức MatDayTV
-- YouTube: https://www.youtube.com/@MatDayTV
-- Instagram: https://www.instagram.com/matdaytv/
-- TikTok: https://www.tiktok.com/@matdattv
+## Technical Discovery
+- Sitemap: https://longlin1120.github.io/matdaytv/sitemap.xml
+- Robots: https://longlin1120.github.io/matdaytv/robots.txt
