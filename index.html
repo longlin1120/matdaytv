@@ -384,6 +384,72 @@
       .cards { grid-template-columns: 1fr 1fr; }
       .card.wide { grid-column: 1 / -1; }
     }
+  
+    .pill-trending {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffe4c4;
+      background: linear-gradient(135deg, rgba(255, 90, 54, 0.28), rgba(255, 176, 32, 0.24));
+      border: 1px solid rgba(255, 138, 76, 0.55);
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .faq-section {
+      margin-top: 26px;
+      padding: 20px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .faq-section h2 {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .faq-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 12px 14px;
+    }
+    .faq-item summary {
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--accent-2);
+      flex-shrink: 0;
+    }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item p {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
   </style>
   <script type="application/ld+json">
 {
@@ -448,6 +514,45 @@
           "position": 8,
           "name": "Shondo — Giày Sandal Trẻ Trung",
           "url": "https://shorten.asia/NkuZEjCg"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://longlin1120.github.io/matdaytv/#faq",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mua sắm qua link trên trang MatDayTV có phải hàng chính hãng không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tất cả 8 đường dẫn trên MatDayTV đều dẫn trực tiếp tới website hoặc gian hàng chính hãng tại Việt Nam (SAVANI, Beauty Box, Con Cưng, LUG.vn, TIKI, Aristino, VERA, Shondo). Bạn đặt hàng, thanh toán và nhận bảo hành trực tiếp từ thương hiệu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bấm vào link tiếp thị liên kết trên MatDayTV có bị tăng giá sản phẩm không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hoàn toàn không. Giá sản phẩm và chính sách đổi trả bạn nhận được giữ nguyên như khi truy cập trực tiếp vào thương hiệu; MatDayTV chỉ nhận hoa hồng giới thiệu nhỏ từ đối tác mà không tính thêm bất kỳ chi phí nào cho người mua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Làm sao lọc nhanh quà Tết 2027 theo người nhận trên MatDayTV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tại mục Quà Tết 2027 theo người nhận, bạn chỉ cần chạm một lần vào nhóm Tặng Bố, Tặng Mẹ & Người thương, Cho Bé & Gia đình hoặc Tự thưởng để xem ngay các thương hiệu phù hợp, sau đó bấm Sao chép link chia sẻ gửi vào nhóm gia đình."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nếu cần hỗ trợ đổi trả, giao hàng hoặc bảo hành đơn hàng Tết 2027 thì liên hệ ở đâu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vì đơn hàng được đặt trực tiếp tại từng thương hiệu chính hãng, bạn chỉ cần liên hệ tổng đài hoặc bộ phận chăm sóc khách hàng của chính cửa hàng đã đặt mua (kèm mã đơn hàng) để được xử lý nhanh nhất theo chính sách của hãng."
+          }
         }
       ]
     }
@@ -537,6 +642,7 @@
               <div class="brand-cat">Mỹ phẩm &amp; chăm sóc da chính hãng</div>
             </div>
           </div>
+                  <span class="pill-trending">🔥 Được xem nhiều hôm nay</span>
         </div>
         <p class="card-desc">Thiên đường mỹ phẩm Hàn Quốc và quốc tế 100% chính hãng, đầy đủ skincare, trang điểm và quà tặng kèm theo đơn.</p>
         <div class="card-actions">
@@ -573,6 +679,7 @@
               <div class="brand-cat">Vali kéo, balo &amp; phụ kiện du lịch</div>
             </div>
           </div>
+                  <span class="pill-trending">🔥 Được xem nhiều hôm nay</span>
         </div>
         <p class="card-desc">Vali kéo chống vỡ, balo công sở và túi du lịch bảo hành chính hãng, thường xuyên có mã giảm giá sâu cho mùa du lịch.</p>
         <div class="card-actions">
@@ -591,6 +698,7 @@
               <div class="brand-cat">Sách, điện tử, gia dụng &amp; tiêu dùng</div>
             </div>
           </div>
+                  <span class="pill-trending">🔥 Được xem nhiều hôm nay</span>
         </div>
         <p class="card-desc">Sàn thương mại điện tử nổi tiếng với giao hàng nhanh TikiNOW, cam kết hàng chính hãng và chính sách đổi trả minh bạch.</p>
         <div class="card-actions">
@@ -652,6 +760,28 @@
           <button type="button" class="share-btn" data-copy-url="https://longlin1120.github.io/matdaytv/" title="Sao chép link chia sẻ">Sao chép link chia sẻ</button>
         </div>
       </a>
+    </section>
+
+    <section class="faq-section" id="faq-tet-2027" aria-label="Câu hỏi thường gặp khi mua sắm Tết 2027">
+      <h2>Câu Hỏi Thường Gặp Khi Săn Quà Tết 2027</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Mua sắm qua link trên trang MatDayTV có phải hàng chính hãng không?</summary>
+          <p>Tất cả 8 đường dẫn trên MatDayTV đều dẫn trực tiếp tới website hoặc gian hàng chính hãng tại Việt Nam (SAVANI, Beauty Box, Con Cưng, LUG.vn, TIKI, Aristino, VERA, Shondo). Bạn đặt hàng, thanh toán và nhận bảo hành trực tiếp từ thương hiệu.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Bấm vào link tiếp thị liên kết trên MatDayTV có bị tăng giá sản phẩm không?</summary>
+          <p>Hoàn toàn không. Giá sản phẩm và chính sách đổi trả bạn nhận được giữ nguyên như khi truy cập trực tiếp vào thương hiệu; MatDayTV chỉ nhận hoa hồng giới thiệu nhỏ từ đối tác mà không tính thêm bất kỳ chi phí nào cho người mua.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Làm sao lọc nhanh quà Tết 2027 theo người nhận trên MatDayTV?</summary>
+          <p>Tại mục Quà Tết 2027 theo người nhận, bạn chỉ cần chạm một lần vào nhóm Tặng Bố, Tặng Mẹ & Người thương, Cho Bé & Gia đình hoặc Tự thưởng để xem ngay các thương hiệu phù hợp, sau đó bấm Sao chép link chia sẻ gửi vào nhóm gia đình.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Nếu cần hỗ trợ đổi trả, giao hàng hoặc bảo hành đơn hàng Tết 2027 thì liên hệ ở đâu?</summary>
+          <p>Vì đơn hàng được đặt trực tiếp tại từng thương hiệu chính hãng, bạn chỉ cần liên hệ tổng đài hoặc bộ phận chăm sóc khách hàng của chính cửa hàng đã đặt mua (kèm mã đơn hàng) để được xử lý nhanh nhất theo chính sách của hãng.</p>
+        </details>
+      </div>
     </section>
 
     <section class="channels" aria-label="Kênh chính thức MatDayTV">
