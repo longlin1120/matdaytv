@@ -278,6 +278,46 @@
       line-height: 1.6;
       padding: 0 8px;
     }
+    .filter-wrap {
+      margin: 14px 0 14px;
+    }
+    .filter-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: #dbe3f2;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .filter-pill:hover {
+      border-color: rgba(255, 176, 32, 0.55);
+      color: #fff;
+    }
+    .filter-pill.active {
+      background: linear-gradient(135deg, #ff5a36, #ff8533);
+      border-color: transparent;
+      color: #fff;
+    }
+    .card.is-hidden {
+      display: none;
+    }
     @media (min-width: 600px) {
       .wrap { padding: 36px 20px 64px; }
       h1 { font-size: 28px; }
@@ -285,6 +325,75 @@
       .card.wide { grid-column: 1 / -1; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "MatDayTV — Góc Săn Deal Chính Hãng Việt Nam",
+      "url": "https://longlin1120.github.io/matdaytv/",
+      "inLanguage": "vi-VN",
+      "description": "Tổng hợp link ưu đãi và mua sắm chính hãng tại Việt Nam từ MatDayTV: SAVANI, Beauty Box, Con Cưng, LUG.vn, TIKI, Aristino, VERA và Shondo."
+    },
+    {
+      "@type": "ItemList",
+      "name": "8 Thương Hiệu Chính Hãng Chọn Lọc MatDayTV",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SAVANI — Thời Trang Gia Đình",
+          "url": "https://shorten.asia/ruzYVCHG"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Beauty Box — Mỹ Phẩm Chính Hãng",
+          "url": "https://shorten.asia/4vk7XtDf"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Con Cưng — Mẹ & Bé Chính Hãng",
+          "url": "https://shorten.asia/81qSC6wd"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "LUG.vn — Vali & Du Lịch",
+          "url": "https://shorten.asia/5cbwPbF8"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "TIKI Chính Hãng — Giao Nhanh 2H",
+          "url": "https://shorten.asia/MtmchQtP"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Aristino — Thời Trang Nam",
+          "url": "https://shorten.asia/v2HcaWtR"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "VERA — Nội Y & Đồ Mặc Nhà",
+          "url": "https://shorten.asia/9PTrbQ2e"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Shondo — Giày Sandal Trẻ Trung",
+          "url": "https://shorten.asia/NkuZEjCg"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <main class="wrap">
@@ -314,8 +423,20 @@
       <span>Link Trực Tiếp</span>
     </div>
 
-    <section class="cards" aria-label="Danh sách 8 thương hiệu chính hãng">
-      <a class="card" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
+    <div class="filter-wrap" aria-label="Tìm nhanh theo nhu cầu">
+      <div class="filter-label">Tìm nhanh theo nhu cầu</div>
+      <div class="filter-bar" role="tablist" aria-label="Bộ lọc danh mục thương hiệu">
+        <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">Tất cả (8)</button>
+        <button type="button" class="filter-pill" data-filter="me-be" aria-pressed="false">Mẹ &amp; Bé</button>
+        <button type="button" class="filter-pill" data-filter="my-pham" aria-pressed="false">Mỹ phẩm</button>
+        <button type="button" class="filter-pill" data-filter="thoi-trang" aria-pressed="false">Thời trang</button>
+        <button type="button" class="filter-pill" data-filter="du-lich" aria-pressed="false">Du lịch</button>
+        <button type="button" class="filter-pill" data-filter="mua-nhanh" aria-pressed="false">Mua nhanh 2H</button>
+      </div>
+    </div>
+
+    <section class="cards" id="brand-cards" aria-label="Danh sách 8 thương hiệu chính hãng">
+      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/ruzYVCHG" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/savani.png" alt="Ưu đãi thời trang chính hãng SAVANI từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -331,7 +452,7 @@
         <div class="cta">Xem Ưu Đãi SAVANI Ngay →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="my-pham" href="https://shorten.asia/4vk7XtDf" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/beautybox.png" alt="Ưu đãi mỹ phẩm chính hãng Beauty Box từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -346,7 +467,7 @@
         <div class="cta">Săn Deal Beauty Box →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="me-be" href="https://shorten.asia/81qSC6wd" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/concung.png" alt="Ưu đãi mẹ và bé chính hãng Con Cưng từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -361,7 +482,7 @@
         <div class="cta">Mua Hàng Con Cưng →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="du-lich" href="https://shorten.asia/5cbwPbF8" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/lug.png" alt="Ưu đãi vali và phụ kiện du lịch LUG.vn từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -376,7 +497,7 @@
         <div class="cta">Chọn Vali Tại LUG.vn →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="mua-nhanh" href="https://shorten.asia/MtmchQtP" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <img class="card-visual" src="assets/tiki.png" alt="Ưu đãi mua sắm chính hãng TIKI từ MatDayTV" loading="lazy" />
         <div class="card-head">
           <div class="brand-box">
@@ -391,7 +512,7 @@
         <div class="cta">Khám Phá Deal TIKI →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/v2HcaWtR" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/v2HcaWtR" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-aristino">AR</div>
@@ -406,7 +527,7 @@
         <div class="cta">Xem Ưu Đãi Aristino →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/9PTrbQ2e" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/9PTrbQ2e" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-vera">VR</div>
@@ -421,7 +542,7 @@
         <div class="cta">Khám Phá VERA Ngay →</div>
       </a>
 
-      <a class="card" href="https://shorten.asia/NkuZEjCg" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <a class="card" data-cat="thoi-trang" href="https://shorten.asia/NkuZEjCg" target="_blank" rel="noopener noreferrer nofollow sponsored">
         <div class="card-head">
           <div class="brand-box">
             <div class="brand-icon i-shondo">SD</div>
@@ -451,5 +572,25 @@
       <p style="margin-top:6px;">© 2026 MatDayTV • Tổng hợp ưu đãi chính hãng tại Việt Nam</p>
     </footer>
   </main>
+  <script>
+    (function () {
+      var pills = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('#brand-cards .card');
+      pills.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-filter');
+          pills.forEach(function (p) {
+            var active = p === btn;
+            p.classList.toggle('active', active);
+            p.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          cards.forEach(function (card) {
+            var match = key === 'all' || card.getAttribute('data-cat') === key;
+            card.classList.toggle('is-hidden', !match);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
